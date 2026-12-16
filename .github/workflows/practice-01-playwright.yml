@@ -1,0 +1,37 @@
+name: 실습 01 - Playwright
+
+on:
+  push:
+    branches: [ main ]
+    paths: [ 'practice/01-selenium-to-playwright/**', '.github/workflows/practice-01-playwright.yml' ]
+  workflow_dispatch:
+
+defaults:
+  run:
+    working-directory: practice/01-selenium-to-playwright
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+
+    - name: 라이브러리 설치
+      run: pip install -r requirements.txt
+
+    - name: 브라우저 설치
+      run: python -m playwright install --with-deps chromium
+
+    - name: 테스트 실행
+      run: python -m pytest -v --durations=0
+
+    - name: 실패 기록(trace, 스크린샷) 업로드
+      if: failure()
+      uses: actions/upload-artifact@v4
+      with:
+        name: playwright-results
+        path: practice/01-selenium-to-playwright/test-results/
