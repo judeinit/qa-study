@@ -1,5 +1,7 @@
 # 🧪 QA Study
 
+![실습 01](https://github.com/judeinit/qa-study/actions/workflows/practice-01-playwright.yml/badge.svg)
+
 QA·테스트 자동화를 공부하며 **직접 코드로 따라 해 본 실습**을 모아 두는 저장소입니다.
 읽은 글 정리와 생각은 블로그에 씁니다 → https://judeinit.github.io
 
@@ -22,6 +24,6 @@ qa-study/
 
 | 날짜 | 주제 | 도구 | 폴더 | 관련 글 |
 |---|---|---|---|---|
-| | | | | |
+| 2026-12-16 | Selenium 테스트를 Playwright로 옮겨 비교 | Playwright, pytest | [01-selenium-to-playwright](practice/01-selenium-to-playwright) | [블로그](https://judeinit.github.io/posts/selenium-to-playwright/) |
 
-> 관련 프로젝트: [qa-automation-project](https://github.com/judeinit/qa-automation-project) — Selenium·Pytest 웹 자동화, Postman API 테스트
+> 관련 프로젝트: [qa-automation-project](https://github.com/judeinit/qa-automation-project) — Selenium UI·requests API 자동화, 스모크/회귀 CI
