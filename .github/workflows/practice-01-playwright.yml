@@ -1,4 +1,4 @@
-name: 실습 01 - Playwright
+name: Playwright
 
 on:
   push:

@@ -1,4 +1,4 @@
-# 실습 01. Selenium 테스트를 Playwright로 옮기기
+# Selenium 테스트를 Playwright로 옮기기
 
 - **날짜**: 2026-12-16
 - **도구**: Python, pytest, Playwright (pytest-playwright)

@@ -1,4 +1,4 @@
-name: 실습 02 - pytest-bdd
+name: pytest-bdd
 
 on:
   push:

@@ -1,4 +1,4 @@
-# 실습 02. 테스트를 문장으로 쓰기 (pytest-bdd)
+# 테스트를 한글 문장으로 쓰기 (pytest-bdd)
 
 - **날짜**: 2026-12-29
 - **도구**: Python, pytest-bdd, Playwright
